@@ -1,0 +1,13 @@
+*
+!bazarr.py
+!requirements.txt
+!bazarr/
+!custom_libs/
+!libs/
+!migrations/
+!frontend/
+frontend/node_modules
+frontend/build
+**/__pycache__
+**/*.pyc
+**/.env*

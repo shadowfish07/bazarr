@@ -838,6 +838,19 @@ export const ProviderList: Readonly<ProviderInfo[]> = [
     ],
   },
   {
+    key: "xunlei",
+    name: "Xunlei",
+    description: "Chinese Cloud Subtitles Provider",
+    inputs: [
+      {
+        type: "text",
+        key: "base_url",
+        name: "Base URL",
+        defaultValue: "https://api-shoulei-ssl.xunlei.com",
+      },
+    ],
+  },
+  {
     key: "yavkanet",
     name: "Yavka.net",
     description: "Bulgarian Subtitles Provider",
