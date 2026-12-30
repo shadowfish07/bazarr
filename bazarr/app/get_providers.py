@@ -153,6 +153,10 @@ def provider_throttle_map():
                 f"{midnight_gmt_limit_reset_timedelta().seconds // 3600 + 1} hours"),
             APIThrottled: (datetime.timedelta(minutes=15), "15 minutes"),
         },
+        "xunlei": {
+            TooManyRequests: (datetime.timedelta(minutes=30), "30 minutes"),
+            ServiceUnavailable: (datetime.timedelta(minutes=10), "10 minutes"),
+        },
         "subhd": {
             TooManyRequests: (datetime.timedelta(minutes=30), "30 minutes"),
             DownloadLimitExceeded: (datetime.timedelta(minutes=30), "30 minutes"),
@@ -416,6 +420,9 @@ def get_providers_auth():
         },
         'subtitlecat': {
             'include_machine_translated': settings.subtitlecat.include_machine_translated,
+        },
+        'xunlei': {
+            'base_url': settings.xunlei.base_url,
         },
         'subhd': {
             'base_url': settings.subhd.base_url,

@@ -576,6 +576,9 @@ validators = [
     # subtitlecat section
     Validator('subtitlecat.include_machine_translated', must_exist=True, default=False, is_type_of=bool),
 
+    # xunlei section
+    Validator('xunlei.base_url', must_exist=True, default='https://api-shoulei-ssl.xunlei.com', is_type_of=str),
+
     # subhd section
     Validator('subhd.base_url', must_exist=True, default='https://subhd.tv', is_type_of=str),
 ]
